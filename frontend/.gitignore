@@ -23,37 +23,3 @@ dist-ssr
 *.sln
 *.sw?
 
-
-src/
-│
-├── assets/
-│
-├── components/
-│   ├── common/
-│   ├── layout/
-│   ├── cards/
-│   ├── tables/
-│   └── forms/
-│
-├── layouts/
-│
-├── pages/
-│   ├── public/
-│   ├── admin/
-│   ├── technician/
-│   ├── customer/
-│   └── superadmin/
-│
-├── routes/
-├── data/
-├── context/
-├── hooks/
-├── services/
-├── utils/
-│
-├── styles/
-│   ├── index.css
-│   └── variables.css
-│
-├── App.jsx
-└── main.jsx
