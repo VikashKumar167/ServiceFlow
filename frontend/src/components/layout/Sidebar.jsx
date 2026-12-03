@@ -1,4 +1,3 @@
-
 import React from 'react';
 import {
   FaHome,
@@ -33,6 +32,7 @@ function Sidebar({ isOpen, onClose }) {
       <aside className={`sidebar ${isOpen ? 'sidebar-open' : ''}`}>
 
         <div className="sidebar-brand">
+            {/* <i className="fa-solid fa-screwdriver-wrench"></i> */}
           <h3>ServiceFlow</h3>
         </div>
 

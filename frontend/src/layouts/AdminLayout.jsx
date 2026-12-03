@@ -1,13 +1,12 @@
+import React, { useState } from "react";
 
-import React, { useState } from 'react';
+import Sidebar from "../components/layout/Sidebar";
+import Navbar from "../components/layout/Navbar";
 
-import Sidebar from '../components/layout/Sidebar';
-import Navbar from '../components/layout/Navbar';
-
-import '../styles/admin-layout.css';
+import "../styles/admin-layout.css";
+import Dashboard from "../pages/admin/Dashboard";
 
 function AdminLayout() {
-
   const [isOpen, setIsOpen] = useState(false);
 
   const toggleSidebar = () => {
@@ -20,33 +19,15 @@ function AdminLayout() {
 
   return (
     <div className="admin-layout">
-
-      <Sidebar
-        isOpen={isOpen}
-        onClose={closeSidebar}
-      />
+      <Sidebar isOpen={isOpen} onClose={closeSidebar} />
 
       <div className="admin-main">
-
         <Navbar onMenuClick={toggleSidebar} />
 
         <main className="admin-content">
-
-          <h2>Welcome to ServiceFlow</h2>
-
-          <p>
-            Manage your customers, technicians and service requests
-            from one place.
-          </p>
-
-          <div className="content-placeholder">
-            Your dashboard content will appear here.
-          </div>
-
+          <Dashboard />
         </main>
-
       </div>
-
     </div>
   );
 }
