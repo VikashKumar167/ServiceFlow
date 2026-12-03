@@ -5,6 +5,7 @@ import Navbar from "../components/layout/Navbar";
 
 import "../styles/admin-layout.css";
 import Dashboard from "../pages/admin/Dashboard";
+import Customers from "../pages/admin/Customers";
 
 function AdminLayout() {
   const [isOpen, setIsOpen] = useState(false);
@@ -25,7 +26,8 @@ function AdminLayout() {
         <Navbar onMenuClick={toggleSidebar} />
 
         <main className="admin-content">
-          <Dashboard />
+          {/* <Dashboard /> */}
+          <Customers/>
         </main>
       </div>
     </div>

@@ -1,0 +1,58 @@
+// src/data/customerServiceData.js
+
+export const customerServices = [
+  {
+    id: "SRV001",
+    customerId: "CUS001",
+    service: "AC Repair",
+    date: "2026-11-20",
+    technician: "Rohit Kumar",
+    amount: 1500,
+    status: "Completed",
+  },
+  {
+    id: "SRV002",
+    customerId: "CUS001",
+    service: "Washing Machine Repair",
+    date: "2026-10-15",
+    technician: "Amit Sharma",
+    amount: 2200,
+    status: "Completed",
+  },
+  {
+    id: "SRV003",
+    customerId: "CUS001",
+    service: "Plumbing",
+    date: "2026-09-05",
+    technician: "Vijay Singh",
+    amount: 800,
+    status: "Completed",
+  },
+  {
+    id: "SRV004",
+    customerId: "CUS002",
+    service: "Refrigerator Repair",
+    date: "2026-11-25",
+    technician: "Rohit Kumar",
+    amount: 1800,
+    status: "Completed",
+  },
+  {
+    id: "SRV005",
+    customerId: "CUS002",
+    service: "AC Servicing",
+    date: "2026-10-10",
+    technician: "Amit Sharma",
+    amount: 1200,
+    status: "Completed",
+  },
+  {
+    id: "SRV006",
+    customerId: "CUS004",
+    service: "Electrical Repair",
+    date: "2026-11-28",
+    technician: "Vijay Singh",
+    amount: 950,
+    status: "In Progress",
+  },
+];

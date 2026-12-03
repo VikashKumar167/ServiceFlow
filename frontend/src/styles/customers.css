@@ -1,0 +1,261 @@
+
+.customers-page {
+  width: 100%;
+}
+
+.customers-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.customers-heading h2 {
+  font-size: 24px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.customers-heading p {
+  color: var(--text-secondary);
+  font-size: 14px;
+}
+
+.add-customer-btn {
+  background: var(--primary);
+  color: white;
+  border: none;
+  padding: 11px 16px;
+  border-radius: 7px;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.add-customer-btn:hover {
+  background: var(--primary-hover);
+}
+
+/* Statistics */
+
+.customer-stat {
+  background: white;
+  padding: 20px;
+  border: 1px solid var(--border-color);
+  border-radius: var(--card-radius);
+}
+
+.customer-stat p {
+  color: var(--text-secondary);
+  font-size: 13px;
+  margin-bottom: 10px;
+}
+
+.customer-stat h3 {
+  font-size: 25px;
+  font-weight: 700;
+  margin: 0;
+}
+
+/* Table Container */
+
+.customer-table-container {
+  background: white;
+  border: 1px solid var(--border-color);
+  border-radius: var(--card-radius);
+  padding: 22px;
+}
+
+.customer-table-heading h4 {
+  font-size: 17px;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+.customer-table-heading p {
+  color: var(--text-secondary);
+  font-size: 13px;
+  margin-bottom: 20px;
+}
+
+/* Filters */
+
+.customer-filters {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.customer-search {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  border: 1px solid var(--border-color);
+  border-radius: 7px;
+  padding: 0 12px;
+  min-width: 0;
+}
+
+.customer-search i {
+  color: var(--text-secondary);
+}
+
+.customer-search input {
+  width: 100%;
+  border: none;
+  outline: none;
+  padding: 11px 0;
+  font-size: 13px;
+  min-width: 0;
+}
+
+.customer-filters select {
+  padding: 11px;
+  border: 1px solid var(--border-color);
+  border-radius: 7px;
+  outline: none;
+  font-size: 13px;
+  background: white;
+}
+
+/* Customer Table */
+
+.customer-table {
+  min-width: 900px;
+  margin-bottom: 0;
+}
+
+.customer-table th {
+  background: #f8fafc;
+  color: var(--text-secondary);
+  font-size: 12px;
+  padding: 14px;
+  white-space: nowrap;
+}
+
+.customer-table td {
+  font-size: 13px;
+  padding: 14px;
+  white-space: nowrap;
+}
+
+.customer-name {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.customer-avatar {
+  width: 38px;
+  height: 38px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: #dbeafe;
+  color: var(--primary);
+  font-weight: 700;
+}
+
+.customer-name strong {
+  display: block;
+  font-size: 13px;
+}
+
+.customer-name small {
+  display: block;
+  color: var(--text-secondary);
+  font-size: 11px;
+  margin-top: 3px;
+}
+
+.spent-amount {
+  font-weight: 600;
+}
+
+.customer-status {
+  padding: 6px 10px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.customer-status.active {
+  background: #dcfce7;
+  color: #15803d;
+}
+
+.customer-status.inactive {
+  background: #fee2e2;
+  color: #b91c1c;
+}
+
+.customer-action {
+  background: transparent;
+  border: none;
+  font-size: 18px;
+  color: var(--text-secondary);
+}
+
+.customer-results {
+  padding-top: 18px;
+  color: var(--text-secondary);
+  font-size: 12px;
+}
+
+/* Mobile */
+
+@media (max-width: 576px) {
+
+  .customers-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .customer-filters {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .customer-search {
+    width: 100%;
+  }
+
+  .customer-filters select {
+    width: 100%;
+  }
+
+  .customer-table-container {
+    padding: 15px;
+  }
+}
+
+.btn-view {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  padding: 7px 14px;
+  border: 1px solid #2563eb;
+  border-radius: 6px;
+  background-color: #eff6ff;
+  color: #2563eb;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.btn-view:hover {
+  background-color: #2563eb;
+  color: #ffffff;
+}
+
+.btn-view i {
+  font-size: 12px;
+}
